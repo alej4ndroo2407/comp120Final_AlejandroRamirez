@@ -9,3 +9,5 @@
 1. Student: Alejandro Ramirez Vargas
 2. Course: COMP 120 - Final
 3. College: Centennial College
+
+This project is my COMP 120 final test.
