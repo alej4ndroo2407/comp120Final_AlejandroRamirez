@@ -11,3 +11,6 @@
 3. College: Centennial College
 
 This project is my COMP 120 final test.
+
+## Contact
+- Github: alej4ndroo2407
